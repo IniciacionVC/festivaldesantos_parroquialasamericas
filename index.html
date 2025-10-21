@@ -8,14 +8,14 @@
     body {
         margin: 0;
         font-family: "Segoe UI", Arial, sans-serif;
-        background: url('santo.png') no-repeat center -1.5cm; /* 📌 sube la imagen 1.5 cm */
+        background: url('santo.png') no-repeat center top; /* 👈 la imagen se queda igual */
         background-size: cover;
         display: flex;
         flex-direction: column;
         align-items: center;
         justify-content: flex-end;
         min-height: 100vh;
-        padding-bottom: 50px; /* espacio inferior */
+        padding-bottom: 50px;
         padding-top: 10px;
     }
 
@@ -27,6 +27,7 @@
         box-shadow: 0 4px 12px rgba(0,0,0,0.25);
         padding: 18px;
         backdrop-filter: blur(3px);
+        margin-bottom: 2cm; /* 📌 sube el cuadro del formulario 2 cm */
     }
 
     h1 {
@@ -89,6 +90,7 @@
             width: 75%;
             max-width: 300px;
             background-color: rgba(253, 243, 231, 0.75);
+            margin-bottom: 1.5cm; /* 📱 también sube en móvil */
         }
         h1 {
             font-size: 1rem;
